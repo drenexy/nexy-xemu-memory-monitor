@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nexy-xemu-memory-monitor"
+version = "0.1.0"
+description = "A Windows UI for monitoring Halo CE memory values from Xemu."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Nexy" }]
+
+[project.scripts]
+nexy-xemu-memory-monitor = "nexy_xemu_memory_monitor.app:main"
+nexy-xmm = "nexy_xemu_memory_monitor.app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nexy_xemu_memory_monitor*"]
